@@ -1,0 +1,6 @@
+{
+  "name": "claude-unit-test-generator",
+  "version": "1.0.0",
+  "description": "This tool leverages the advanced reasoning and code understanding capabilities of Claude to automatically generate high-quality, contextually relevant unit tests for your existing codebase",
+  "license": "ISC"
+}
